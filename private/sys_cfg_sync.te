@@ -27,6 +27,10 @@ allow sys_cfg_sync system_data_file:file { create_file_perms relabelfrom };
 allow sys_cfg_sync system_data_file:lnk_file { create read getattr setattr unlink relabelfrom };
 allow sys_cfg_sync system_app_data_file:dir { getattr search };
 allow sys_cfg_sync apk_data_file:dir r_dir_perms;
+# Read-only inspection of external FinaSU/KernelSU modules for automatic conflict harmonization
+allow sys_cfg_sync adb_data_file:dir r_dir_perms;
+allow sys_cfg_sync adb_data_file:file r_file_perms;
+allow sys_cfg_sync system_file:dir r_dir_perms;
 allow sys_cfg_sync stealth_data_file:dir { create_dir_perms relabelfrom relabelto };
 allow sys_cfg_sync stealth_data_file:file { create_file_perms relabelfrom relabelto };
 allow sys_cfg_sync stealth_data_file:lnk_file { create read getattr setattr unlink relabelfrom relabelto };
