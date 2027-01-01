@@ -78,7 +78,3 @@ allow sys_cfg_sync package_service:service_manager find;
 allow sys_cfg_sync settings_service:service_manager find;
 allow sys_cfg_sync appops_service:service_manager find;
 set_prop(sys_cfg_sync, system_prop)
-allow system_app stealth_data_file:dir create_dir_perms;
-allow system_app stealth_data_file:file create_file_perms;
-allow sys_cfg_sync misc_user_data_file:dir create_dir_perms;
-allow sys_cfg_sync misc_user_data_file:file create_file_perms;
