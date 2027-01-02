@@ -40,7 +40,7 @@ allow system_server zygote:process sigchld;
 allow system_server zygote:process sigkill;
 allow system_server crash_dump:process sigkill;
 allow system_server webview_zygote:process sigkill;
-allow system_server app_zygote:process sigkill;
+allow system_server app_zygote:process { sigkill getpgid };
 
 # Read /system/bin/app_process.
 allow system_server zygote_exec:file r_file_perms;
